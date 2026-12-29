@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-021",
+    "policy_number": "SYN-1021",
+    "claim_type": "collision",
+    "loss_date": "2026-09-08",
+    "reported_date": "2026-09-09",
+    "description": "I bumped a concrete barrier while turning in a school parking lot in Cambridge and cracked the front bumper. My daughter knocked her head on the side window. She has had headaches since, so we took her to a walk-in clinic.",
+    "claimed_amount": 2200,
+    "repair_estimate": 2200,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "injury"
+    ],
+    "why": "The form says no injury, but a passenger has symptoms and saw a doctor.",
+    "clauses": [
+      "4.2",
+      "7.1.2 C"
+    ]
+  }
+}

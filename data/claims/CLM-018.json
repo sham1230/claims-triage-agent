@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-018",
+    "policy_number": "SYN-1018",
+    "claim_type": "collision",
+    "loss_date": "2026-09-20",
+    "reported_date": "2026-09-21",
+    "description": "I started backing out of my garage in Whitby before the door was fully open. The roof spoiler broke and the tailgate is scratched. Nobody was hurt.",
+    "claimed_amount": 1700,
+    "repair_estimate": 1700,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "standard_adjuster",
+    "flags": [
+      "early_loss"
+    ],
+    "why": "Loss 19 days after the policy started, which rules out fast track.",
+    "clauses": [
+      "7.1.2 C"
+    ]
+  }
+}

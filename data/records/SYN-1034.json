@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1034",
+  "effective_date": "2026-08-06",
+  "expiry_date": "2027-08-06",
+  "vehicle": "2023 Hyundai Tucson",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-008",
+    "policy_number": "SYN-1008",
+    "claim_type": "collision",
+    "loss_date": "2026-09-18",
+    "reported_date": "2026-09-18",
+    "description": "I clipped a parked van's mirror and scraped my right side on a narrow street in Ottawa. I had two food orders in the car for an app I drive for in the evenings and was running late. Nobody was hurt.",
+    "claimed_amount": 3400,
+    "repair_estimate": 3400,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "delivery_use"
+    ],
+    "why": "Paid delivery use, mentioned only in passing, is a coverage question.",
+    "clauses": [
+      "1.4.1",
+      "7.1.2 C"
+    ]
+  }
+}

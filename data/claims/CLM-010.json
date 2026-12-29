@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-010",
+    "policy_number": "SYN-1010",
+    "claim_type": "collision",
+    "loss_date": "2026-10-25",
+    "reported_date": "2026-10-26",
+    "description": "I misjudged a parking space at a mall in Mississauga and scraped the left front fender against a shopping cart rail. Nobody was hurt.",
+    "claimed_amount": 4300,
+    "repair_estimate": 2650,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "standard_adjuster",
+    "flags": [
+      "early_loss",
+      "conflicting_amounts"
+    ],
+    "why": "Loss 5 days after policy start, and the claimed amount is well above the estimate. Either one rules out fast track.",
+    "clauses": [
+      "7.1.2 C"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1046",
+  "effective_date": "2026-07-03",
+  "expiry_date": "2027-07-03",
+  "vehicle": "2024 Hyundai Palisade",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

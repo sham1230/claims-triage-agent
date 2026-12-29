@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-001",
+    "policy_number": "SYN-1001",
+    "claim_type": "glass",
+    "loss_date": "2026-08-14",
+    "reported_date": "2026-08-15",
+    "description": "A stone thrown up by a truck on Highway 401 near Milton cracked my windshield. No other damage. A glass shop has quoted for a full replacement.",
+    "claimed_amount": 1200,
+    "repair_estimate": 1200,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "fast_track",
+    "flags": [],
+    "why": "Small, simple, consistent claim with nothing to question.",
+    "clauses": [
+      "7.1.2 B",
+      "7.3"
+    ]
+  }
+}

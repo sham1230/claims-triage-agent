@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1012",
+  "effective_date": "2026-07-10",
+  "expiry_date": "2027-07-10",
+  "vehicle": "2021 Mazda3",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

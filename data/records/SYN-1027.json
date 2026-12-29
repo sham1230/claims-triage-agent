@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1027",
+  "effective_date": "2026-03-25",
+  "expiry_date": "2027-03-25",
+  "vehicle": "2015 Toyota Prius",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

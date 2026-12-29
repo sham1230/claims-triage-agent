@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-013",
+    "policy_number": "SYN-1013",
+    "claim_type": "weather",
+    "loss_date": "2026-07-19",
+    "reported_date": "2026-07-20",
+    "description": "A windstorm in Sudbury brought a tree branch down on my parked car and dented the roof. The windows are fine and the car still drives normally.",
+    "claimed_amount": 3100,
+    "repair_estimate": 3100,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "fast_track",
+    "flags": [],
+    "why": "Small weather claim with one clear cause.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B"
+    ]
+  }
+}

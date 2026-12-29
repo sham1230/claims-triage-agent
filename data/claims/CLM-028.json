@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-028",
+    "policy_number": "SYN-1028",
+    "claim_type": "glass",
+    "loss_date": "2026-09-29",
+    "reported_date": "2026-10-05",
+    "description": "A rock fell off a dump truck on Highway 403 near Brantford and cracked my windshield across the passenger side. The glass shop says it cannot be repaired.",
+    "claimed_amount": 1100,
+    "repair_estimate": 1100,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "fraud_investigation",
+    "flags": [
+      "duplicate_claim"
+    ],
+    "why": "Prior claim CLM-902 has the same policy, type and loss date.",
+    "clauses": [
+      "7.1.2 B"
+    ]
+  }
+}

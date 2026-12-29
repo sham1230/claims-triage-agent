@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-014",
+    "policy_number": "SYN-1014",
+    "claim_type": "vandalism",
+    "loss_date": "2026-09-17",
+    "reported_date": "2026-09-18",
+    "description": "Someone spray painted the driver's door while the car was parked near my office in Windsor. The body shop says the door can be cleaned and repainted.",
+    "claimed_amount": 1450,
+    "repair_estimate": 1450,
+    "injury_reported": false,
+    "police_report_number": "SYN-PR-4414"
+  },
+  "expected": {
+    "route": "fast_track",
+    "flags": [],
+    "why": "The prior vandalism claim has a different loss date, so it is not a duplicate.",
+    "clauses": [
+      "7.1.2 B"
+    ]
+  }
+}

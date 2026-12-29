@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1018",
+  "effective_date": "2026-09-01",
+  "expiry_date": "2027-09-01",
+  "vehicle": "2021 Hyundai Kona",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

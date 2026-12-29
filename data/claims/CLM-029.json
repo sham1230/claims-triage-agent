@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-029",
+    "policy_number": "SYN-1029",
+    "claim_type": "other",
+    "loss_date": "2026-09-24",
+    "reported_date": "2026-09-28",
+    "description": "Something happened to my car last week and now it needs some work done. Please let me know what you need from me and how long this usually takes.",
+    "claimed_amount": 3000,
+    "repair_estimate": 3000,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "manual_review",
+    "flags": [
+      "vague_description"
+    ],
+    "why": "The text does not say what happened or what was damaged.",
+    "clauses": []
+  }
+}

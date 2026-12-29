@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1047",
+  "effective_date": "2026-06-20",
+  "expiry_date": "2027-06-20",
+  "vehicle": "2013 Volkswagen Jetta",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

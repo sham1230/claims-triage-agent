@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-016",
+    "policy_number": "SYN-1016",
+    "claim_type": "collision",
+    "loss_date": "2026-10-27",
+    "reported_date": "2026-10-28",
+    "description": "I was stopped at a red light in Markham when another car hit me from behind. The other driver gave me their insurance details. The trunk and rear bumper need replacing. Nobody was hurt.",
+    "claimed_amount": 6200,
+    "repair_estimate": 6200,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "standard_adjuster",
+    "flags": [],
+    "why": "There is no Collision coverage, but none is needed: the other driver was at fault, so Direct Compensation responds.",
+    "clauses": [
+      "6.1",
+      "6.2"
+    ]
+  }
+}

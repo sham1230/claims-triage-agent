@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-023",
+    "policy_number": "SYN-1023",
+    "claim_type": "collision",
+    "loss_date": "2026-11-21",
+    "reported_date": "2026-11-22",
+    "description": "I scraped the side of the van on a brick gatepost in Richmond Hill. It was my last stop of the day, since I drop off parcels for a courier company on weekends and get paid per box. Nobody was hurt.",
+    "claimed_amount": 1600,
+    "repair_estimate": 1600,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "delivery_use"
+    ],
+    "why": "Paid parcel delivery, mentioned only in passing, is a coverage question.",
+    "clauses": [
+      "1.4.1",
+      "7.1.2 C"
+    ]
+  }
+}

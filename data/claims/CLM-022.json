@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-022",
+    "policy_number": "SYN-1022",
+    "claim_type": "collision",
+    "loss_date": "2026-10-02",
+    "reported_date": "2026-10-03",
+    "description": "I was turning right in downtown Ottawa and a cyclist ran into my front fender. The fender has a dent and a scratch. The cyclist went to hospital by ambulance with a sore knee. I was fine.",
+    "claimed_amount": 900,
+    "repair_estimate": 900,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "injury"
+    ],
+    "why": "The form says no injury, but someone outside the car was hurt.",
+    "clauses": [
+      "3.3"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1040",
+  "effective_date": "2026-08-15",
+  "expiry_date": "2027-08-15",
+  "vehicle": "2021 Volkswagen Tiguan",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

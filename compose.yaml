@@ -1,0 +1,19 @@
+# Runs the API and the front end from the same image.
+services:
+  api:
+    build: .
+    image: claims-triage
+    env_file: .env
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["claims:/srv/saved"]
+
+  ui:
+    image: claims-triage
+    depends_on: [api]
+    command: python -m streamlit run ui/home.py --server.address 0.0.0.0
+    environment:
+      TRIAGE_API: http://api:8000
+    ports: ["127.0.0.1:8501:8501"]
+
+volumes:
+  claims:

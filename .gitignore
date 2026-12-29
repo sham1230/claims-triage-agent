@@ -1,0 +1,13 @@
+.venv/
+.chroma/
+__pycache__/
+.pytest_cache/
+# King's Printer copyright: link to the source instead of publishing it
+data/policies/*.pdf
+# Saved claims and reviews
+claims.sqlite*
+# Secrets
+.env
+# Not published
+.claude/
+data/holdout/

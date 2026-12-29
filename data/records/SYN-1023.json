@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1023",
+  "effective_date": "2026-08-02",
+  "expiry_date": "2027-08-02",
+  "vehicle": "2019 Ford Transit Connect",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

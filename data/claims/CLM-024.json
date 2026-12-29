@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-024",
+    "policy_number": "SYN-1024",
+    "claim_type": "vandalism",
+    "loss_date": "2026-10-19",
+    "reported_date": "2026-10-20",
+    "description": "Someone smashed both tail lights and kicked in the rear door while the car was parked outside my gym in Oshawa. I reported it to the police the same evening.",
+    "claimed_amount": 2700,
+    "repair_estimate": 2700,
+    "injury_reported": false,
+    "police_report_number": "SYN-PR-4424"
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "coverage_question"
+    ],
+    "why": "The policy has no Comprehensive coverage, which is what pays for vandalism.",
+    "clauses": [
+      "7.1.2 B"
+    ]
+  }
+}

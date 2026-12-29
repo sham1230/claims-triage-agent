@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1016",
+  "effective_date": "2026-07-08",
+  "expiry_date": "2027-07-08",
+  "vehicle": "2019 Kia Soul",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

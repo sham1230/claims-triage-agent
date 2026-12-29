@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-017",
+    "policy_number": "SYN-1017",
+    "claim_type": "collision",
+    "loss_date": "2026-12-04",
+    "reported_date": "2026-12-05",
+    "description": "I lost traction on black ice on a county road outside Orillia and slid into a guardrail. The front fender, door and wheel are damaged. I was alone and was not hurt.",
+    "claimed_amount": 9400,
+    "repair_estimate": 9400,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "standard_adjuster",
+    "flags": [],
+    "why": "Clear facts, but the amount is between the fast track and senior limits.",
+    "clauses": [
+      "7.1.2 C"
+    ]
+  }
+}

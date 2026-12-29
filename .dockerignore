@@ -1,0 +1,10 @@
+# Send only what the image needs. This also keeps .env and its key out.
+*
+!requirements.txt
+!app
+!ui
+!.streamlit
+!data/claims
+!data/policies
+!data/records
+**/__pycache__

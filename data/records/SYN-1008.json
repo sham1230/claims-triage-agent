@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1008",
+  "effective_date": "2026-04-12",
+  "expiry_date": "2027-04-12",
+  "vehicle": "2017 Toyota Corolla",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-005",
+    "policy_number": "SYN-1005",
+    "claim_type": "collision",
+    "loss_date": "2026-10-02",
+    "reported_date": "2026-10-03",
+    "description": "I backed into a light pole in a grocery store parking lot in Kingston. The rear bumper is cracked and the tailgate no longer closes properly. Nobody was hurt.",
+    "claimed_amount": 3800,
+    "repair_estimate": 3800,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "outside_policy_period"
+    ],
+    "why": "The loss is 17 days after the policy expired, which is a coverage question.",
+    "clauses": [
+      "7.1.2 C"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-020",
+    "policy_number": "SYN-1020",
+    "claim_type": "other",
+    "loss_date": "2026-10-08",
+    "reported_date": "2026-10-09",
+    "description": "A fire that started in my neighbour's garage in Kitchener spread to my car, which was parked in my own driveway. The fire department put it out, but the car is burned beyond repair. Nobody was hurt.",
+    "claimed_amount": 31000,
+    "repair_estimate": 31000,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [],
+    "why": "The cause is clear, but the amount is over $25,000.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B"
+    ]
+  }
+}

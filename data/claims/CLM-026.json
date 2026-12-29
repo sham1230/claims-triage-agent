@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-026",
+    "policy_number": "SYN-1026",
+    "claim_type": "collision",
+    "loss_date": "2026-08-07",
+    "reported_date": "2026-08-12",
+    "description": "I misjudged the turn into an underground garage in North York and scraped the left side along the wall. Both left doors need paint. Nobody was hurt.",
+    "claimed_amount": 3300,
+    "repair_estimate": 3300,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "outside_policy_period"
+    ],
+    "why": "The loss is three days before the policy started.",
+    "clauses": [
+      "7.1.2 C"
+    ]
+  }
+}

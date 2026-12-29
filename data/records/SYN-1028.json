@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1028",
+  "effective_date": "2026-07-14",
+  "expiry_date": "2027-07-14",
+  "vehicle": "2022 Kia Sportage",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": [
+    {
+      "claim_id": "CLM-902",
+      "claim_type": "glass",
+      "loss_date": "2026-09-29"
+    }
+  ]
+}

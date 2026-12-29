@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1024",
+  "effective_date": "2026-06-11",
+  "expiry_date": "2027-06-11",
+  "vehicle": "2016 Honda Accord",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision"
+  ],
+  "prior_claims": []
+}

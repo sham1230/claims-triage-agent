@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-003",
+    "policy_number": "SYN-1003",
+    "claim_type": "collision",
+    "loss_date": "2026-10-06",
+    "reported_date": "2026-10-07",
+    "description": "I was rear-ended while stopped at a red light on Dundas Street in London. The trunk lid and bumper need replacing. My neck has been stiff since that evening and I have booked a visit with my doctor.",
+    "claimed_amount": 4600,
+    "repair_estimate": 4600,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "injury"
+    ],
+    "why": "The form says no injury, but the description reports neck symptoms.",
+    "clauses": [
+      "4.2",
+      "6.2"
+    ]
+  }
+}

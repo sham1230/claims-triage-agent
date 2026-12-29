@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-015",
+    "policy_number": "SYN-1015",
+    "claim_type": "theft",
+    "loss_date": "2026-11-10",
+    "reported_date": "2026-11-10",
+    "description": "My SUV was stolen from the parking lot of a cinema in Vaughan while we were watching a film. I called the police from the lot and they gave me a report number. I have both keys.",
+    "claimed_amount": 21500,
+    "repair_estimate": 21500,
+    "injury_reported": false,
+    "police_report_number": "SYN-PR-4415"
+  },
+  "expected": {
+    "route": "standard_adjuster",
+    "flags": [],
+    "why": "Theft with a police report. The amount is between the fast track and senior limits.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B",
+      "7.4.4"
+    ]
+  }
+}

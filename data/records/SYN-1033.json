@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1033",
+  "effective_date": "2026-04-09",
+  "expiry_date": "2027-04-09",
+  "vehicle": "2018 Mazda CX-3",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1010",
+  "effective_date": "2026-10-20",
+  "expiry_date": "2027-10-20",
+  "vehicle": "2022 Volkswagen Jetta",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

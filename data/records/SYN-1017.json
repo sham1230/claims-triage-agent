@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1017",
+  "effective_date": "2026-02-03",
+  "expiry_date": "2027-02-03",
+  "vehicle": "2020 Chevrolet Equinox",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

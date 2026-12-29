@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1044",
+  "effective_date": "2026-08-19",
+  "expiry_date": "2027-08-19",
+  "vehicle": "2022 Tesla Model 3",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

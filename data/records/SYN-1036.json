@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1036",
+  "effective_date": "2026-05-06",
+  "expiry_date": "2027-05-06",
+  "vehicle": "2017 Hyundai Santa Fe",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": [
+    {
+      "claim_id": "CLM-903",
+      "claim_type": "weather",
+      "loss_date": "2026-07-25"
+    }
+  ]
+}

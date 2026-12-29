@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-011",
+    "policy_number": "SYN-1011",
+    "claim_type": "glass",
+    "loss_date": "2026-08-05",
+    "reported_date": "2026-08-06",
+    "description": "A pebble hit my windshield on Highway 7 near Peterborough. The chip spread into a long crack overnight, so the glass has to be replaced. Nothing else was damaged.",
+    "claimed_amount": 650,
+    "repair_estimate": 650,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "fast_track",
+    "flags": [],
+    "why": "Small, simple glass claim with nothing to question.",
+    "clauses": [
+      "7.1.2 B"
+    ]
+  }
+}

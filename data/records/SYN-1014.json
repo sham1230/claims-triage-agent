@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1014",
+  "effective_date": "2026-05-22",
+  "expiry_date": "2027-05-22",
+  "vehicle": "2022 Nissan Kicks",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": [
+    {
+      "claim_id": "CLM-901",
+      "claim_type": "vandalism",
+      "loss_date": "2026-06-30"
+    }
+  ]
+}

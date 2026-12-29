@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-025",
+    "policy_number": "SYN-1025",
+    "claim_type": "collision",
+    "loss_date": "2026-08-22",
+    "reported_date": "2026-08-23",
+    "description": "I spun into a tire wall at a motorsport park near Bowmanville and damaged the front bumper and splitter. It was a club event where we each got three timed laps. Nobody was hurt.",
+    "claimed_amount": 4200,
+    "repair_estimate": 4200,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "senior_adjuster",
+    "flags": [
+      "coverage_question"
+    ],
+    "why": "Timed laps suggest a race or speed test, which the policy excludes.",
+    "clauses": [
+      "1.4.6",
+      "7.2.2"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1045",
+  "effective_date": "2026-03-08",
+  "expiry_date": "2027-03-08",
+  "vehicle": "2014 Ford Focus",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

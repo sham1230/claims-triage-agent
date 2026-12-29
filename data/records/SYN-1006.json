@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1006",
+  "effective_date": "2026-02-20",
+  "expiry_date": "2027-02-20",
+  "vehicle": "2023 Kia Forte",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": [
+    {
+      "claim_id": "CLM-900",
+      "claim_type": "vandalism",
+      "loss_date": "2026-09-05"
+    }
+  ]
+}

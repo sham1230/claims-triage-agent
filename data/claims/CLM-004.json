@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-004",
+    "policy_number": "SYN-1004",
+    "claim_type": "weather",
+    "loss_date": null,
+    "reported_date": "2026-09-30",
+    "description": "Hail left dents across the hood and roof while the car was parked outside my apartment building in Barrie. The body shop recommends paintless dent repair.",
+    "claimed_amount": 2900,
+    "repair_estimate": 2900,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "manual_review",
+    "flags": [
+      "missing_information"
+    ],
+    "why": "No loss date, so the policy period cannot be checked.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B"
+    ]
+  }
+}

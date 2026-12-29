@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-019",
+    "policy_number": "SYN-1019",
+    "claim_type": "weather",
+    "loss_date": "2026-08-11",
+    "reported_date": "2026-08-12",
+    "description": "Hail dented the hood, roof and trunk while the car was parked at a trailhead near Collingwood. The attached estimate covers all of the dents.",
+    "claimed_amount": 4700,
+    "repair_estimate": 2900,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "standard_adjuster",
+    "flags": [
+      "conflicting_amounts"
+    ],
+    "why": "The claimed amount is well above the repair estimate.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B"
+    ]
+  }
+}

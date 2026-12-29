@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-027",
+    "policy_number": "SYN-1027",
+    "claim_type": "theft",
+    "loss_date": "2026-07-28",
+    "reported_date": "2026-07-29",
+    "description": "The catalytic converter was cut out from under my car while it was parked at a commuter lot in Pickering. The car was very loud when I started it, and my mechanic confirmed the part was gone.",
+    "claimed_amount": 2300,
+    "repair_estimate": 2300,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "fraud_investigation",
+    "flags": [
+      "theft_without_police_report"
+    ],
+    "why": "Theft of a part with no police report.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B"
+    ]
+  }
+}

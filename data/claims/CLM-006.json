@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-006",
+    "policy_number": "SYN-1006",
+    "claim_type": "vandalism",
+    "loss_date": "2026-09-05",
+    "reported_date": "2026-10-11",
+    "description": "Someone scratched both passenger side doors with a key while the car was parked on my street in Hamilton overnight. The doors need to be repainted.",
+    "claimed_amount": 2400,
+    "repair_estimate": 2400,
+    "injury_reported": false,
+    "police_report_number": "SYN-PR-4410"
+  },
+  "expected": {
+    "route": "fraud_investigation",
+    "flags": [
+      "duplicate_claim"
+    ],
+    "why": "Prior claim CLM-900 has the same policy, type and loss date.",
+    "clauses": [
+      "7.1.2 B"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-030",
+    "policy_number": null,
+    "claim_type": "collision",
+    "loss_date": "2026-10-11",
+    "reported_date": "2026-10-12",
+    "description": "I reversed into a fire hydrant outside a pharmacy in St. Catharines and dented the tailgate. Nobody was hurt. I could not find my policy number.",
+    "claimed_amount": 2500,
+    "repair_estimate": 2500,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "manual_review",
+    "flags": [
+      "missing_information"
+    ],
+    "why": "No policy number, so no policy record can be checked.",
+    "clauses": null
+  }
+}

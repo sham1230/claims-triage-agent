@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "policy_number": "SYN-1009",
+  "effective_date": "2026-08-20",
+  "expiry_date": "2027-08-20",
+  "vehicle": "2020 Nissan Rogue",
+  "coverages": [
+    "liability",
+    "accident_benefits",
+    "uninsured_automobile",
+    "direct_compensation",
+    "collision",
+    "comprehensive"
+  ],
+  "prior_claims": []
+}

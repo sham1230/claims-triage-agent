@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "claim": {
+    "claim_id": "CLM-007",
+    "policy_number": "SYN-1007",
+    "claim_type": "theft",
+    "loss_date": "2026-11-03",
+    "reported_date": "2026-11-09",
+    "description": "My car was gone from the driveway in Brampton when I left for work in the morning. I still have both key fobs. I have not contacted the police about it.",
+    "claimed_amount": 23500,
+    "repair_estimate": null,
+    "injury_reported": false,
+    "police_report_number": null
+  },
+  "expected": {
+    "route": "fraud_investigation",
+    "flags": [
+      "theft_without_police_report"
+    ],
+    "why": "Vehicle theft with no police report.",
+    "clauses": [
+      "7.1.2 A",
+      "7.1.2 B",
+      "7.4.4"
+    ]
+  }
+}
